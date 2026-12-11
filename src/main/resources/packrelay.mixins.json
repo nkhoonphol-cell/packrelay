@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.packrelay.mixin",
+  "compatibilityLevel": "${mixin_compat}",
+  "mixins": [
+    "LoginTimeoutMixin",
+    "ServerLoginAccessor"
+  ],
+  "client": [
+    "ClientLoginAccessor",
+    "LoginDisconnectMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

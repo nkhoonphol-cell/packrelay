@@ -1,0 +1,49 @@
+name: Bug Report
+description: Report a bug, crash, or delivery issue in PackRelay
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do **not** report security vulnerabilities here—use **GitHub Security Advisories** under the Security tab instead.
+  - type: dropdown
+    id: mc_version
+    attributes:
+      label: Minecraft Version
+      options:
+        - "1.21.1"
+        - "1.21"
+        - "1.20.4"
+        - "1.20.3"
+        - "1.20.1"
+        - "1.20"
+    validations:
+      required: true
+  - type: input
+    id: packrelay_version
+    attributes:
+      label: PackRelay Version
+      placeholder: "e.g. 1.0.0+1.21.1"
+    validations:
+      required: true
+  - type: input
+    id: loader_versions
+    attributes:
+      label: Fabric Loader, Fabric API & Java Versions
+      placeholder: "e.g. Fabric Loader 0.16.10, Fabric API 0.116.19+1.21.1, Java 21 (Windows 11)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Client / Server Logs
+      description: Paste relevant lines from latest.log or crash reports (redact any IPs or tokens).
+      render: text

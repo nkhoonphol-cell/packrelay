@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "packrelay",
+  "version": "${version}",
+  "name": "PackRelay",
+  "description": "Consent-first, Ed25519-signed, Modrinth-verifiable file delivery and named mod removal for Fabric servers, applied safely after Minecraft closes.",
+  "authors": [
+    "IsZaelye"
+  ],
+  "contact": {
+    "homepage": "https://github.com/nkhoonphol-cell/packrelay",
+    "sources": "https://github.com/nkhoonphol-cell/packrelay",
+    "issues": "https://github.com/nkhoonphol-cell/packrelay/issues"
+  },
+  "license": "LGPL-3.0-only",
+  "icon": "assets/packrelay/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.packrelay.PackRelay"
+    ],
+    "client": [
+      "com.packrelay.client.PackRelayClient"
+    ]
+  },
+  "mixins": [
+    "packrelay.mixins.json"
+  ],
+  "depends": {
+    "java": ">=${java_version}",
+    "minecraft": "${mc_range}",
+    "fabricloader": "${loader_min}",
+    "fabric-api": "*",
+    "fabric-lifecycle-events-v1": "*",
+    "fabric-networking-api-v1": "*",
+    "fabric-command-api-v2": "*"
+  }
+}

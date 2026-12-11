@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest an improvement or new capability for PackRelay
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: What problem does this solve for server owners or players?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Behavior
+      description: Describe how you envision this working while preserving PackRelay's consent-first security model.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or Extra Context
+      description: Any trade-offs, config options, or edge cases to consider.
