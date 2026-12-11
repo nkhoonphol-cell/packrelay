@@ -45,6 +45,8 @@ Install the matching `packrelay-<version>+<mc>.jar` on both the **server** and e
 
 ## How to Use
 
+![PackRelay v1.0.0 complete Server to Client usage walkthrough](docs/images/packrelay-how-to-use.gif)
+
 ### For Server Owners
 
 #### 1. First-Time Setup
